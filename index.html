@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#191617">
+<meta name="description" content="Журнал об итальянских центрах красоты Aldo Coppola.">
+<title>Aldo Coppola — журнал</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="style.css?v=2">
+<script src="vendor/page-flip.js" defer></script>
+<script src="reader.js?v=2" defer></script>
+</head>
+<body>
+<main class="reader" aria-label="Журнал Aldo Coppola" tabindex="-1">
+  <header class="masthead">
+    <img src="logo.png" width="25" height="25" alt="">
+    <h1>ALDO COPPOLA <span>Журнал</span></h1>
+  </header>
+  <div class="stage">
+    <div class="volume">
+      <div id="book" class="book">
+        <div class="leaf"><img src="pages/p-01.jpg" alt="Обложка Aldo Coppola. Milano 1965 · Moscow 1996" width="396" height="574" fetchpriority="high"></div>
+      </div>
+    </div>
+  </div>
+  <nav class="controls" aria-label="Управление журналом">
+    <button id="prev" aria-label="Предыдущая страница" type="button" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+    <label class="picker"><span class="sr">Перейти к странице</span><span id="counter" aria-hidden="true">01 / 35</span><select id="jump" disabled><option>Обложка</option></select></label>
+    <button id="next" aria-label="Следующая страница" type="button" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button id="zoom" aria-label="Увеличить страницу" type="button" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5M8 10.5h5m-2.5-2.5v5"/></svg></button>
+  </nav>
+  <div class="progress" aria-hidden="true"><div id="progress"></div></div>
+  <p class="sr" id="status" role="status"></p>
+</main>
+<dialog id="detail" aria-label="Увеличенная страница">
+  <div class="detail-toolbar"><button id="close-zoom" type="button">Закрыть ×</button></div>
+  <div class="detail-scroll"><img id="detail-image" alt=""></div>
+</dialog>
+</body>
+</html>
